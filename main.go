@@ -22,7 +22,7 @@ import (
 
 const (
 	serverName    = "timebound-iam"
-	serverVersion = "0.9.0"
+	serverVersion = "0.10.0"
 
 	defaultDirName   = ".tiam"
 	credentialSubdir = "creds"
