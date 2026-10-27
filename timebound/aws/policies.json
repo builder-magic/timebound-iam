@@ -241,5 +241,10 @@
     "iam_prefix": "ce",
     "read_only": "arn:aws:iam::528752326388:policy/tb-ce-read-only",
     "full": "arn:aws:iam::528752326388:policy/tb-ce-full"
+  },
+  "servicediscovery": {
+    "iam_prefix": "servicediscovery",
+    "read_only": "arn:aws:iam::aws:policy/AWSCloudMapReadOnlyAccess",
+    "full": "arn:aws:iam::aws:policy/AWSCloudMapFullAccess"
   }
 }
